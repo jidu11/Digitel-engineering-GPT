@@ -1,7 +1,6 @@
 # Digitel-engineering-GPT 
-# BappyGPT
 
-BappyGPT is an open-source **agentic AI chatbot** built with **Python, FastAPI, LangGraph, LangChain, Google Gemini, Tavily, ChromaDB, and SQLite**.
+Digitel-engineering-GPT is an open-source **agentic AI chatbot** built with **Python, FastAPI, LangGraph, LangChain, Google Gemini, Tavily, ChromaDB, and SQLite**.
 
 It supports real-time streaming chat, document uploads, retrieval-augmented generation (RAG), web search, conversation memory, and a simple web UI.
 
@@ -62,13 +61,13 @@ Optional for deployment:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/entbappy/BappyGPT.git
+git clone https://github.com/jidu11/Digitel-engineering-GPT.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd BappyGPT
+cd Digitel-engineering-GPT
 ```
 
 ### 3. Create a virtual environment
@@ -106,7 +105,7 @@ TAVILY_API_KEY=your_tavily_api_key
 LANGSMITH_TRACING=false
 LANGSMITH_ENDPOINT=https://api.smith.langchain.com
 LANGSMITH_API_KEY=your_langsmith_api_key
-LANGSMITH_PROJECT=bappygpt
+LANGSMITH_PROJECT=Digitel-eng-project 
 ```
 
 If you do not want to use LangSmith tracing, keep:
@@ -162,7 +161,7 @@ BappyGPT/
 ### 1. Build the Docker image
 
 ```bash
-docker build -t bappygpt .
+docker build -t Digitel-engineering-GPT .
 ```
 
 ### 2. Run the Docker container
@@ -328,11 +327,11 @@ Example:
 
 ```text
 AWS_DEFAULT_REGION=us-east-1
-ECR_REPO=bappygpt
+ECR_REPO=Digitel-engineering-GPT
 GOOGLE_MODEL=gemini-2.5-flash
 LANGSMITH_TRACING=true
 LANGSMITH_ENDPOINT=https://api.smith.langchain.com
-LANGSMITH_PROJECT=bappygpt
+LANGSMITH_PROJECT=Digitel-engineering-GPT
 ```
 
 ---
